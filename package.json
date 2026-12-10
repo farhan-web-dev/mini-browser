@@ -1,0 +1,16 @@
+{
+  "name": "mini-browser",
+  "private": true,
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run start:dev -w @mini-browser/api\" \"npm run dev -w @mini-browser/web\"",
+    "build": "npm run build -w @mini-browser/api && npm run build -w @mini-browser/web",
+    "seed": "npm run seed -w @mini-browser/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "@mini-browser/api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start:dev": "nest start --watch",
+    "build": "nest build",
+    "seed": "tsx src/seed.ts"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.0.11",
+    "@nestjs/core": "^11.0.11",
+    "@nestjs/mongoose": "^11.0.3",
+    "@nestjs/platform-express": "^11.0.11",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.1",
+    "dotenv": "^18.0.10",
+    "he": "^1.2.0",
+    "mongoose": "^8.12.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "sanitize-html": "^2.14.0"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^11.0.5",
+    "@types/he": "^1.2.3",
+    "@types/node": "^22.13.10",
+    "@types/sanitize-html": "^2.13.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
